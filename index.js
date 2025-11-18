@@ -28,6 +28,12 @@ app.use(cors());
 
 connectDB();
 
+app.get("/", (req, res) => {
+  res.send(
+    "🌐 App server / API is running LIVE. Welcome to the Meditation API!"
+  );
+});
+
 app.use("/api/auth", authRoutes);
 app.use("/api/meditation", meditationRoutes);
 
